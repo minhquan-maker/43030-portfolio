@@ -1,3 +1,3 @@
 # 43030 portfolio (static site)
-No build step. Deploy on Vercel: push this folder to a GitHub repo, then Vercel > Add New > Project > import it (Framework preset: Other).
-Anchors: /#e1 ... /#e18, /#e13a to /#e13d.
+No build step. Deployed on Vercel from `main`. Anchors: `/#e1` to `/#e18`, `/#e13a` to `/#e13d`, `/#goal-1` to `/#goal-4`.
+Fonts: IBM Plex Sans and Mono, self-hosted (SIL Open Font License, see `assets/fonts/LICENSE-IBM-Plex.txt`).
