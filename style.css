@@ -143,3 +143,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 @media(max-width:900px){.hl{grid-template-columns:1fr 1fr}.hl a:nth-child(3){border-left:0}.hl a:nth-child(n+3){border-top:1px solid var(--hair)}}
 @media(max-width:520px){.hl{grid-template-columns:1fr}.hl a{border-left:0;border-top:1px solid var(--hair)}.hl a:first-child{border-top:0}}
 @media print{.totop{display:none}}
+
+.sq.dr{background:linear-gradient(135deg,var(--acc) 50%,#fff 50%);border-color:var(--acc)}
+h5{font:600 .95rem/1.4 var(--sans);margin:26px 0 6px}
+blockquote.callout{margin:14px 0}
